@@ -110,7 +110,7 @@ function App() {
         className="fixed left-0 right-0 top-0 z-50 border-b border-white/10 bg-ink/55 px-5 py-4 text-bone backdrop-blur-xl"
       >
         <div className="mx-auto flex max-w-7xl items-center justify-between">
-          <a href="#top" className="font-display text-2xl tracking-wide">Space Affairs</a>
+          <a href="#top" className="font-display text-2xl tracking-wide">Prince Interior</a>
           <div className="hidden items-center gap-9 text-xs font-medium uppercase tracking-[0.24em] text-bone/78 md:flex">
             {navItems.map((item) => (
               <a className="transition hover:text-brass" href={`#${item.toLowerCase()}`} key={item}>
@@ -154,7 +154,7 @@ function App() {
             Luxury Interior Design Studio
           </motion.p>
           <motion.h1 variants={reveal} className="max-w-5xl font-display text-[18vw] leading-[0.76] tracking-normal md:text-[9.5rem]">
-            Space Affairs
+            Prince Interior
           </motion.h1>
           <motion.div variants={reveal} className="mt-8 grid max-w-5xl gap-8 md:grid-cols-[1.2fr_.8fr] md:items-end">
             <p className="max-w-2xl text-2xl leading-tight text-bone/92 md:text-4xl">
@@ -204,7 +204,7 @@ function App() {
               Interiors with feeling, precision, and quiet permanence.
             </h2>
             <p className="mt-7 text-lg leading-9 text-bone/70">
-              Space Affairs creates deeply personal interiors where elegance and function move together. Every home is approached as a composition of light, texture, proportion, storage, and ritual, refined until modern living feels effortless.
+              Prince Interior creates deeply personal interiors where elegance and function move together. Every home is approached as a composition of light, texture, proportion, storage, and ritual, refined until modern living feels effortless.
             </p>
             <div className="mt-10 grid grid-cols-3 border-y border-bone/12 py-7 text-center">
               {["Material", "Mood", "Flow"].map((item) => (
@@ -282,7 +282,7 @@ function App() {
           <SectionIntro eyebrow="Client Notes" title="Trust built through atmosphere and detail." text="An editorial testimonial composition for a premium brand story." />
           <div className="relative min-h-[470px]">
             {[
-              ["Space Affairs transformed our home into something timeless and luxurious.", "Villa Owner, Chennai", "left-0 top-4 md:w-[48%]"],
+              ["Prince Interior transformed our home into something timeless and luxurious.", "Villa Owner, Chennai", "left-0 top-4 md:w-[48%]"],
               ["Every material felt intentional. The final direction was calm, refined, and deeply personal.", "Founder Residence", "right-0 top-28 md:w-[43%]"],
               ["Their eye for proportion changed how every room feels from morning to evening.", "Workspace Client", "left-[10%] bottom-0 md:w-[42%]"],
             ].map(([quote, name, pos], index) => (
@@ -331,16 +331,16 @@ function App() {
             <h2 className="font-display text-6xl leading-[0.9] md:text-8xl">Let’s transform your space into something extraordinary.</h2>
           </motion.div>
           <motion.div variants={reveal} initial="hidden" whileInView="visible" viewport={{ once: true }} className="border border-bone/14 bg-bone/8 p-7 backdrop-blur-xl md:p-10">
-            <p className="text-lg leading-8 text-bone/70">For residences, villas, boutique offices, and full interior direction, connect with Space Affairs.</p>
+            <p className="text-lg leading-8 text-bone/70">For residences, villas, boutique offices, and full interior direction, connect with Prince Interior.</p>
             <div className="mt-9 space-y-5">
               <a className="flex items-center gap-4 border-b border-bone/12 pb-5 transition hover:text-brass" href="tel:+910000000000">
                 <Phone size={20} /> +91 00000 00000
               </a>
-              <a className="flex items-center gap-4 border-b border-bone/12 pb-5 transition hover:text-brass" href="mailto:hello@spaceaffairs.studio">
-                <Mail size={20} /> hello@spaceaffairs.studio
+              <a className="flex items-center gap-4 border-b border-bone/12 pb-5 transition hover:text-brass" href="mailto:hello@princeinterior.studio">
+                <Mail size={20} /> hello@princeinterior.studio
               </a>
               <a className="flex items-center gap-4 transition hover:text-brass" href="https://instagram.com" target="_blank" rel="noreferrer">
-                <Camera size={20} /> @spaceaffairs
+                <Camera size={20} /> @princeinterior
               </a>
             </div>
           </motion.div>
@@ -351,14 +351,14 @@ function App() {
         <div className="mx-auto flex max-w-7xl flex-col gap-6 md:flex-row md:items-center md:justify-between">
           <div className="flex items-center gap-3">
             <SquareStack className="text-brass" size={22} />
-            <span className="font-display text-3xl">Space Affairs</span>
+            <span className="font-display text-3xl">Prince Interior</span>
           </div>
           <div className="flex flex-wrap gap-6 text-xs uppercase tracking-[0.22em] text-soot/60">
             {navItems.map((item) => (
               <a className="hover:text-ink" href={`#${item.toLowerCase()}`} key={item}>{item}</a>
             ))}
           </div>
-          <p className="text-xs uppercase tracking-[0.2em] text-soot/45">© 2026 Space Affairs</p>
+          <p className="text-xs uppercase tracking-[0.2em] text-soot/45">© 2026 Prince Interior</p>
         </div>
       </footer>
     </main>
